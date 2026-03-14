@@ -3,7 +3,34 @@
 
 # Data Structures and Algorithms
 
-Clean example implementations of data structures and algorithms written in different languages.
+An open-source, educational repository containing clean implementations of common algorithms and data structures across multiple programming languages. Designed as a learning resource and collaborative reference for developers.
+
+## Overview
+
+- **633 implementation files** across **20 algorithm categories**
+- **9 programming languages**: C++ (165), Python (147), Java (103), JavaScript (60), Go (53), C (53), PHP (21), Rust (16), Ruby (15)
+- MIT licensed and open to community contributions
+
+## Algorithm Categories
+
+| Category | Examples |
+|---|---|
+| **Sort** | Bubble, Quick, Merge, Heap, Radix, Shell, Counting, Cycle, and more |
+| **Search** | Binary, Linear, Jump, Ternary, Interpolation, Best-First |
+| **Graph Search** | BFS, DFS, Dijkstra, Kruskal's, Prim's, A*, Bellman-Ford, Topological Sort |
+| **Dynamic Programming** | Knapsack, Coin Change, LCS, LIS, Rod Cutting, Matrix Chain Multiplication |
+| **Data Structures** | BST, AVL, B-Tree, Red-Black Tree, Hash Tables, Heaps, Segment Trees, Suffix Arrays |
+| **Cryptography** | Caesar, RSA, Vigenère, AES, Playfair, Hill, Rail Fence, and 8+ more ciphers |
+| **Backtracking** | N-Queens, Sudoku, Knight's Tour, Permutations, Rat in Maze, Word Search |
+| **Greedy** | Huffman Coding, Activity Selection, Job Sequencing, Egyptian Fractions |
+| **Math** | Fibonacci, Primes, GCD, Factorial, Fast Exponentiation |
+| **String Search** | KMP, Rabin-Karp, Tries, Quick Search |
+| **Cluster Analysis** | K-Means, DBSCAN |
+| **Geometry** | Graham Scan |
+| **Puzzles** | Einstein Puzzle, Magic Square, 99 Bottles |
+| **Process Scheduling** | Operating systems scheduling algorithms |
+| **Synchronization** | Producer-Consumer problem |
+| **Deep Learning** | Neural network implementations |
 
 ## List of implementations
 ![Algorithms list](https://github.com/ZoranPandovski/al-go-rithms/blob/master/Implementations.md)
